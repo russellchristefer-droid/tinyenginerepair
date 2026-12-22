@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Tiny Engine Repair share card</title>
+  <style>
+    @font-face {
+      font-family: "Oswald";
+      font-style: normal;
+      font-weight: 500;
+      src: url("../fonts/oswald-500.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "Oswald";
+      font-style: normal;
+      font-weight: 600;
+      src: url("../fonts/oswald-600.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "Source Sans 3";
+      font-style: normal;
+      font-weight: 400;
+      src: url("../fonts/source-sans-400.ttf") format("truetype");
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      background: #0C0B0B;
+    }
+    .card {
+      width: 1200px;
+      height: 630px;
+      display: grid;
+      grid-template-columns: 548px 1fr;
+      background: #0C0B0B;
+      color: #F5F1EA;
+      position: relative;
+    }
+    .spine {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 14px;
+      background: #C4121A;
+      z-index: 3;
+    }
+    .copy {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 56px 36px 56px 62px;
+    }
+    .kicker {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+      font-family: Oswald, sans-serif;
+      font-weight: 500;
+      font-size: 18px;
+      letter-spacing: 0.26em;
+      color: #C4121A;
+    }
+    .mark {
+      width: 28px;
+      height: 28px;
+      flex: none;
+    }
+    h1 {
+      font-family: Oswald, sans-serif;
+      font-weight: 600;
+      font-size: 86px;
+      line-height: 0.86;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+      color: #F5F1EA;
+    }
+    .rule {
+      width: 84px;
+      height: 5px;
+      margin: 26px 0 20px;
+      background: #C4121A;
+    }
+    .tag {
+      font-family: "Source Sans 3", sans-serif;
+      font-weight: 400;
+      font-size: 28px;
+      line-height: 1.2;
+      color: #F5F1EA;
+    }
+    .phone {
+      margin-top: 26px;
+      font-family: Oswald, sans-serif;
+      font-weight: 500;
+      font-size: 42px;
+      letter-spacing: 0.03em;
+      color: #C4121A;
+    }
+    .photo {
+      position: relative;
+      overflow: hidden;
+      background: #161413;
+    }
+    .photo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 62% 48%;
+    }
+    .photo .fade {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, #0C0B0B 0%, rgba(12, 11, 11, 0.72) 16%, rgba(12, 11, 11, 0.08) 46%, rgba(12, 11, 11, 0) 68%),
+        linear-gradient(180deg, rgba(12, 11, 11, 0.28), transparent 28%, transparent 72%, rgba(12, 11, 11, 0.4));
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="spine"></div>
+    <div class="copy">
+      <p class="kicker">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="6" fill="#C4121A"/>
+          <rect x="7.5" y="6.5" width="17" height="4.2" rx="1.2" fill="#F5F1EA"/>
+          <rect x="13.9" y="6.5" width="4.2" height="18.5" rx="1.2" fill="#F5F1EA"/>
+          <circle cx="23.2" cy="23.2" r="3" fill="#0C0B0B"/>
+          <circle cx="23.2" cy="23.2" r="1.15" fill="#F5F1EA"/>
+        </svg>
+        SMALL ENGINES
+      </p>
+      <h1>Tiny Engine<br>Repair</h1>
+      <div class="rule"></div>
+      <p class="tag">New parts, careful repairs.</p>
+      <p class="phone">248-762-8161</p>
+    </div>
+    <div class="photo">
+      <img src="../../public/photos/shop.jpg" alt="" />
+      <div class="fade"></div>
+    </div>
+  </div>
+</body>
+</html>

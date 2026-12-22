@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Tiny Engine Repair",
+      "hasCanvas": false,
+      "bodyTextLen": 3197,
+      "bodyTextHash": "b589447315eefd03454d126a92684ac33c682a8bea3dd245eaa78fd1f8501b2c",
+      "bodyTextPrefix": "Skip to content TINY ENGINE REPAIR Services Estimate Work About ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Tiny Engine Repair",
+      "hasCanvas": false,
+      "bodyTextLen": 3197,
+      "bodyTextHash": "5b5a032dcdc027dec3b19274e8a7314bd94763ae163e42ba7dc27d1d6c1e4aa6",
+      "bodyTextPrefix": "Skip to content TINY ENGINE REPAIR 248-762-8101 Services Estimat",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
